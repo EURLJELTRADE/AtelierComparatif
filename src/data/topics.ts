@@ -43,7 +43,8 @@ export const topics = {
     links: [
       "/guides/nettoyant-moteur-criteres-choix/",
       "/guides/nettoyant-injecteurs-utilite/",
-      "/guides/nettoyant-egr-admission/"
+      "/guides/nettoyant-egr-admission/",
+      "/guides/nettoyer-debitmetre-air/"
     ]
   },
   lubrification: {
