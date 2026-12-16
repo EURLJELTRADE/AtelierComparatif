@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img" aria-labelledby="titre description">
+  <title id="titre">Comprendre une mauvaise masse automobile</title>
+  <desc id="description">Le circuit fermé comporte une batterie, un consommateur et une résistance parasite sur le retour de masse. Un voltmètre mesure la différence de potentiel de part et d’autre de cette résistance.</desc>
+  <rect width="1400" height="900" fill="#12263a"/>
+  <rect x="50" y="115" width="1300" height="670" rx="30" fill="#18334a" stroke="#3b5568" stroke-width="2"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="100" y="187" font-size="24" font-weight="700" letter-spacing="3" fill="#f3a84f">ÉLECTRICITÉ AUTOMOBILE · SCHÉMA DE PRINCIPE</text>
+    <text x="100" y="250" font-size="57" font-weight="700" fill="#f7fafb">Où se perd la tension ?</text>
+    <text x="100" y="290" font-size="25" fill="#c6d9e3">Mesurer la liaison de retour pendant le fonctionnement du circuit.</text>
+    <!-- Battery and load -->
+    <g stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="9">
+      <path d="M253 362H1085V405" stroke="#df7356"/>
+      <path d="M1085 515V574H828" stroke="#90c4d9"/>
+      <path d="M588 574H253V515" stroke="#90c4d9"/>
+      <path d="M253 362V405" stroke="#df7356"/>
+      <!-- parasite resistance -->
+      <path d="M588 574h32l14 -20 26 40 26 -40 26 40 26 -40 26 40 14 -20h50" stroke="#ffbf64"/>
+      <!-- DMM probes in parallel to the suspect connection -->
+      <path d="M588 574V668H648" stroke="#91b3c5" stroke-width="5"/>
+      <path d="M828 574V668H764" stroke="#df7356" stroke-width="5"/>
+    </g>
+    <g fill="#18334a" stroke="#bdd0dd" stroke-width="4">
+      <rect x="104" y="405" width="298" height="110" rx="16"/>
+      <rect x="937" y="405" width="296" height="110" rx="16"/>
+      <rect x="648" y="620" width="116" height="92" rx="13"/>
+    </g>
+    <g fill="#f7fafb" font-size="27" font-weight="700" text-anchor="middle">
+      <text x="253" y="452">BATTERIE</text><text x="253" y="484" font-size="21" font-weight="400" fill="#c6d9e3">réseau 12 V</text>
+      <text x="1085" y="453">RÉCEPTEUR</text><text x="1085" y="484" font-size="20" font-weight="400" fill="#c6d9e3">en fonctionnement</text>
+      <text x="706" y="676" font-size="35">V</text>
+    </g>
+    <g fill="#ffbf64" font-size="25" text-anchor="middle" font-weight="700">
+      <text x="708" y="540">Résistance parasite</text>
+      <text x="706" y="753" font-size="23">Voltmètre : mesure de la chute de tension</text>
+    </g>
+    <g fill="#df7356"><circle cx="253" cy="362" r="7"/><text x="267" y="395" font-size="30" font-weight="700">+</text></g>
+    <g fill="#90c4d9"><circle cx="253" cy="515" r="7"/><text x="270" y="550" font-size="31" font-weight="700">−</text><circle cx="588" cy="574" r="7"/><circle cx="828" cy="574" r="7"/></g>
+    <text x="450" y="349" font-size="22" fill="#f4b4a1">Alimentation positive</text>
+    <text x="272" y="622" font-size="21" fill="#b9dbe9">Retour vers la batterie</text>
+    <text x="997" y="620" font-size="21" fill="#b9dbe9">Liaison de masse</text>
+  </g>
+</svg>
