@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img" aria-labelledby="titre desc">
+ <title id="titre">Deux objectifs d'entretien électrique</title>
+ <desc id="desc">Deux surfaces métalliques stylisées : un nettoyage évaporant retire le dépôt et un traitement lubrifiant maintient un film de protection.</desc>
+ <rect width="1400" height="900" fill="#192b3a"/>
+ <g font-family="Arial, Helvetica, sans-serif">
+  <text x="700" y="188" text-anchor="middle" fill="#f3b35f" font-size="24" font-weight="700" letter-spacing="3">COMPARATIF DOCUMENTAIRE · CONTACTS ÉLECTRIQUES</text>
+  <text x="700" y="249" text-anchor="middle" fill="#f6f9fc" font-size="49" font-weight="700">Nettoyer ou protéger ?</text>
+  <rect x="85" y="302" width="594" height="450" rx="22" fill="#263e50" stroke="#718a9a" stroke-width="2"/>
+  <rect x="721" y="302" width="594" height="450" rx="22" fill="#263e50" stroke="#718a9a" stroke-width="2"/>
+  <text x="382" y="362" text-anchor="middle" fill="#fff" font-size="32" font-weight="700">Nettoyage évaporant</text>
+  <text x="1018" y="362" text-anchor="middle" fill="#fff" font-size="32" font-weight="700">Entretien lubrifiant</text>
+  <rect x="166" y="561" width="433" height="80" rx="8" fill="#acbec7" stroke="#dae3e8" stroke-width="3"/>
+  <rect x="802" y="561" width="433" height="80" rx="8" fill="#acbec7" stroke="#dae3e8" stroke-width="3"/>
+  <rect x="802" y="544" width="433" height="18" rx="8" fill="#ecaa54"/>
+  <g fill="#8ad4eb">
+   <path d="M244 430 q-39 49 -5 65 q35 8 38 -21 q0 -17 -33 -44z"/>
+   <path d="M380 412 q-39 49 -5 65 q35 8 38 -21 q0 -17 -33 -44z"/>
+   <path d="M516 430 q-39 49 -5 65 q35 8 38 -21 q0 -17 -33 -44z"/>
+  </g>
+  <g stroke="#c1d9e3" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+   <path d="M283 545v-37l-9 12m9-12 9 12"/>
+   <path d="M447 545v-37l-9 12m9-12 9 12"/>
+  </g>
+  <path d="M1018 415q-40 50-40 76a40 40 0 0 0 80 0q0-26-40-76z" fill="#ecaa54"/>
+  <g text-anchor="middle" font-size="22" font-weight="700">
+   <text x="382" y="692" fill="#c6e7f2">Surface sèche après évaporation</text>
+   <text x="1018" y="692" fill="#ffcf91">Film si la pièce l'autorise</text>
+  </g>
+ </g>
+</svg>

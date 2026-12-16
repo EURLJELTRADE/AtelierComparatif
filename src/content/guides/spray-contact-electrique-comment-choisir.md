@@ -11,6 +11,7 @@ imageAlt: "Batterie automobile et câbles électriques"
 related:
   - "/guides/nettoyer-cosse-batterie-oxydee/"
   - "/comparatifs/nettoyant-contact-vs-degrippant/"
+  - "/comparatifs/wd40-specialist-vs-liqui-moly-spray-electronique/"
 ---
 
 Les faux contacts, l’humidité, l’oxydation et les dépôts peuvent perturber le fonctionnement d’une connexion électrique.
@@ -152,3 +153,5 @@ Un spray contact est destiné aux connexions électriques.
 Même si certaines formules multifonctions revendiquent une action sur l’humidité, elles ne doivent pas être considérées automatiquement comme équivalentes à un nettoyant contact sans résidu.
 
 Notre [comparatif nettoyant contact vs dégrippant](/comparatifs/nettoyant-contact-vs-degrippant/) détaille les différences.
+
+Pour aller plus loin, notre [comparatif WD-40 Specialist et LIQUI MOLY Spray électronique](/comparatifs/wd40-specialist-vs-liqui-moly-spray-electronique/) distingue deux références réelles ; découvrez également [quand privilégier une graisse diélectrique](/guides/nettoyant-contact-ou-graisse-dielectrique/) et [comment diagnostiquer un faux contact dans une prise automobile](/guides/faux-contact-connecteur-electrique-automobile/).

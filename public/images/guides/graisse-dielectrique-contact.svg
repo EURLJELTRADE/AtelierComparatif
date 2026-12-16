@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img" aria-labelledby="titre desc">
+ <title id="titre">Graisse diélectrique et contact électrique</title><desc id="desc">Deux contacts métalliques en appui en des points localisés. Une graisse adaptée occupe certains espaces périphériques sans être le chemin de conduction.</desc>
+ <rect width="1400" height="900" fill="#15283a"/>
+ <g font-family="Arial, Helvetica, sans-serif">
+  <text x="80" y="185" fill="#f4b35e" font-size="24" font-weight="700" letter-spacing="3">LUBRIFICATION · VUE MICROSCOPIQUE SIMPLIFIÉE</text>
+  <text x="80" y="249" font-size="51" fill="#f5f8fa" font-weight="700">Le courant traverse le métal</text>
+  <text x="80" y="291" font-size="23" fill="#b9cbd6">Le film protecteur occupe les espaces, lorsque le montage le prévoit.</text>
+  <rect x="80" y="330" width="1240" height="430" rx="22" fill="#20394d" stroke="#6b879b" stroke-width="2"/>
+  <path d="M160 384H1240V490L1160 482 1050 540 940 487 830 510 700 540 580 485 454 512 328 540 235 488 160 500Z" fill="#aebfc9" stroke="#ecf1f3" stroke-width="3"/>
+  <path d="M160 630L235 587 328 540 454 588 580 565 700 540 830 580 940 565 1050 540 1160 591 1240 570V700H160Z" fill="#aebfc9" stroke="#ecf1f3" stroke-width="3"/>
+  <g fill="#eca953" opacity=".93">
+   <path d="M164 503L235 491 324 540 235 584 164 627Z"/>
+   <path d="M332 541L454 515 580 488 696 539 580 562 454 585Z"/>
+   <path d="M704 541L830 513 940 490 1046 539 940 562 830 577Z"/>
+   <path d="M1054 541L1160 485 1237 493 1237 567 1160 588Z"/>
+  </g>
+  <g fill="#89dcf3">
+   <circle cx="328" cy="540" r="13"/><circle cx="700" cy="540" r="13"/><circle cx="1050" cy="540" r="13"/>
+  </g>
+  <g stroke="#135d78" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" fill="none">
+   <path d="M328 444V631m-14-20 14 20 14-20"/><path d="M700 444V631m-14-20 14 20 14-20"/><path d="M1050 444V631m-14-20 14 20 14-20"/>
+  </g>
+  <text x="180" y="418" font-size="24" font-weight="700" fill="#17364c">Surface métallique</text>
+  <text x="180" y="678" font-size="24" font-weight="700" fill="#17364c">Surface métallique</text>
+  <circle cx="500" cy="731" r="9" fill="#eca953"/><text x="520" y="738" font-size="22" fill="#f6f7fa">Film protecteur</text>
+  <circle cx="829" cy="731" r="9" fill="#89dcf3"/><text x="849" y="738" font-size="22" fill="#f6f7fa">Appui métal-métal</text>
+ </g>
+</svg>
