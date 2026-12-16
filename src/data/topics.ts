@@ -26,10 +26,13 @@ export const topics = {
   },
   electricite: {
     name: "Électricité & contacts",
-    seoTitle: "Électricité automobile : diagnostic des masses et nettoyants contact",
-    description: "Diagnostiquer les défauts de masse, entretenir les cosses de batterie et choisir des produits adaptés aux connexions électriques automobiles.",
-    intro: "Un défaut électrique ne se règle pas toujours avec un aérosol. Ce dossier associe diagnostic des liaisons de masse, entretien des cosses de batterie et choix de nettoyants adaptés aux connecteurs.",
+    seoTitle: "Électricité automobile : diagnostic des masses, connecteurs et produits d’entretien",
+    description: "Diagnostiquer des défauts de masse et de connecteurs, entretenir les cosses de batterie et choisir les nettoyants et graisses électriques adaptés.",
+    intro: "Un défaut électrique ne se règle pas toujours avec un aérosol. Ce dossier regroupe les méthodes de diagnostic des connecteurs et liaisons de masse, l’entretien des cosses, la protection des contacts et les comparatifs de produits.",
     links: [
+      "/guides/faux-contact-connecteur-electrique-automobile/",
+      "/guides/nettoyant-contact-ou-graisse-dielectrique/",
+      "/comparatifs/wd40-specialist-vs-liqui-moly-spray-electronique/",
       "/guides/mauvaise-masse-electrique-automobile/",
       "/guides/spray-contact-electrique-comment-choisir/",
       "/comparatifs/nettoyant-contact-vs-degrippant/",

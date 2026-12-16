@@ -11,7 +11,7 @@ imageAlt: "Schéma électrique simplifié montrant le retour du courant vers la 
 related:
   - "/guides/nettoyer-cosse-batterie-oxydee/"
   - "/guides/spray-contact-electrique-comment-choisir/"
-  - "/comparatifs/nettoyant-contact-vs-degrippant/"
+  - "/guides/faux-contact-connecteur-electrique-automobile/"
 ---
 
 Un démarreur qui peine alors que la batterie vient d'être changée, des feux qui varient d'intensité ou plusieurs défauts électroniques sans rapport apparent : ces symptômes peuvent avoir une cause commune, une **mauvaise connexion à la masse**. Elle n'est cependant pas la seule explication possible. Une batterie insuffisamment chargée, un faisceau abîmé ou un alternateur défaillant peuvent provoquer des manifestations similaires.
@@ -236,6 +236,8 @@ Il n'existe pas de périodicité universelle. Respectez le programme d'entretien
 ## Notre conclusion
 
 La bonne stratégie n'est pas de pulvériser un produit sur tous les connecteurs : c'est d'identifier la liaison concernée, de vérifier sa qualité en conditions pertinentes et d'intervenir uniquement sur le défaut constaté. Le nettoyage est utile lorsque les surfaces sont récupérables ; le remplacement est préférable lorsque le câble ou la connexion est matériellement détérioré.
+
+Si la restriction semble localisée dans une prise plutôt que sur une liaison de masse commune, consultez notre [guide des faux contacts de connecteurs](/guides/faux-contact-connecteur-electrique-automobile/).
 
 Retrouvez nos articles complémentaires dans le [dossier électricité et contacts](/dossiers/electricite/) pour approfondir les produits de nettoyage et de protection électrique.
 

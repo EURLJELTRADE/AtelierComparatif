@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img" aria-labelledby="titre desc">
+ <title id="titre">Anatomie simplifiée d'un connecteur automobile</title>
+ <desc id="desc">Coupe éclatée avec deux boîtiers, des contacts mâles et femelles, des sertissages, des fils et des joints. Le verrouillage est indiqué en haut.</desc>
+ <rect width="1400" height="900" fill="#142b3c"/>
+ <g font-family="Arial, Helvetica, sans-serif">
+  <text x="75" y="186" font-size="22" letter-spacing="3" font-weight="700" fill="#efb15b">DIAGNOSTIC · CONNECTIQUE AUTOMOBILE</text>
+  <text x="75" y="251" font-size="51" font-weight="700" fill="#f4f8fa">Un faux contact, plusieurs causes</text>
+  <rect x="65" y="309" width="1270" height="453" rx="25" fill="#203c50"/>
+  <!-- housings -->
+  <path d="M240 407H559V636H240Z" fill="#455e6e" stroke="#bdced9" stroke-width="3"/>
+  <path d="M841 407H1160V636H841Z" fill="#455e6e" stroke="#bdced9" stroke-width="3"/>
+  <g fill="#172b3b" stroke="#9eb4c2" stroke-width="2">
+   <rect x="265" y="449" width="294" height="59" rx="7"/><rect x="265" y="535" width="294" height="59" rx="7"/>
+   <rect x="841" y="449" width="294" height="59" rx="7"/><rect x="841" y="535" width="294" height="59" rx="7"/>
+  </g>
+  <!-- wires -->
+  <g stroke-linecap="round" stroke-width="22">
+   <path d="M115 478H370M1030 478H1285" stroke="#7ab5d3"/>
+   <path d="M115 564H370M1030 564H1285" stroke="#e29c6c"/>
+  </g>
+  <g fill="#e1ae64" stroke="#f6d096" stroke-width="3">
+   <path d="M366 464h66v-8h88v14h119v16H520v14h-88v-8h-66z"/>
+   <path d="M366 550h66v-8h88v14h119v16H520v14h-88v-8h-66z"/>
+   <path d="M1034 465h-64v-9h-89v9h-89v-12h-39v50h39v-12h89v9h89v-9h64z"/>
+   <path d="M1034 550h-64v-8h-89v8h-89v-12h-39v51h39v-13h89v10h89v-8h64z"/>
+  </g>
+  <!-- sealing elements, latch -->
+  <g fill="#92c8af" stroke="#bce2ce" stroke-width="2">
+   <rect x="272" y="454" width="36" height="48" rx="5"/><rect x="272" y="540" width="36" height="48" rx="5"/>
+   <rect x="1092" y="454" width="36" height="48" rx="5"/><rect x="1092" y="540" width="36" height="48" rx="5"/>
+   <path d="M551 418h14v209h-14zM835 418h14v209h-14z"/>
+  </g>
+  <path d="M370 407V390h147l19 17h23" stroke="#f3b35f" stroke-width="10" fill="none" stroke-linejoin="round"/>
+  <path d="M841 403h55v-17h39v21" stroke="#f3b35f" stroke-width="10" fill="none" stroke-linejoin="round"/>
+  <g stroke="#cbdce5" stroke-width="2.5" fill="none">
+   <path d="M290 499v155h-75"/><path d="M403 590v75h-25"/>
+   <path d="M603 486v177h-15"/><path d="M775 563v100h60"/>
+   <path d="M1110 592v50h85"/>
+   <path d="M477 391v-44h190"/>
+  </g>
+  <g font-size="22" font-weight="700" fill="#f1f6fa">
+   <text x="95" y="688">Joint de fil</text><text x="348" y="700">Sertissage</text>
+   <text x="543" y="701">Contact mâle</text><text x="757" y="701">Contact femelle</text>
+   <text x="1071" y="685">Joint de fil</text><text x="681" y="355">Verrouillage</text>
+  </g>
+  <text x="700" y="740" text-anchor="middle" font-size="19" fill="#bdd0db">Illustration de principe — les systèmes et formes varient suivant les constructeurs.</text>
+ </g>
+</svg>
