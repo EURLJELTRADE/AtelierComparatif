@@ -10,6 +10,7 @@ image: "https://images.pexels.com/photos/32282232/pexels-photo-32282232.jpeg?aut
 imageAlt: "Batterie automobile avec câbles et bornes"
 related:
   - "/guides/spray-contact-electrique-comment-choisir/"
+  - "/guides/mauvaise-masse-electrique-automobile/"
 ---
 
 Une cosse de batterie couverte de dépôts blancs, bleutés ou verdâtres peut provoquer une mauvaise connexion électrique.
@@ -107,3 +108,5 @@ Une cosse fissurée ou un câble fortement attaqué doit être remplacé.
 Si la cosse est fissurée, fortement attaquée ou incapable d’assurer un serrage correct, le nettoyage ne suffit plus.
 
 Pour comprendre les produits adaptés, consultez notre [guide du spray contact électrique](/guides/spray-contact-electrique-comment-choisir/).
+
+Si les difficultés électriques persistent après remise en état des bornes, notre [guide sur le diagnostic d’une mauvaise masse automobile](/guides/mauvaise-masse-electrique-automobile/) explique comment orienter les contrôles de la liaison de retour.

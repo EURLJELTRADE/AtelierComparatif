@@ -26,10 +26,11 @@ export const topics = {
   },
   electricite: {
     name: "Électricité & contacts",
-    seoTitle: "Nettoyants contacts et entretien électrique automobile",
-    description: "Sprays contact, cosses de batterie et entretien des connexions électriques automobiles.",
-    intro: "Les connexions électriques demandent des produits adaptés aux contacts, plastiques et composants sensibles. Ce dossier rassemble nos contenus sur les sprays contact et l’entretien des connexions.",
+    seoTitle: "Électricité automobile : diagnostic des masses et nettoyants contact",
+    description: "Diagnostiquer les défauts de masse, entretenir les cosses de batterie et choisir des produits adaptés aux connexions électriques automobiles.",
+    intro: "Un défaut électrique ne se règle pas toujours avec un aérosol. Ce dossier associe diagnostic des liaisons de masse, entretien des cosses de batterie et choix de nettoyants adaptés aux connecteurs.",
     links: [
+      "/guides/mauvaise-masse-electrique-automobile/",
       "/guides/spray-contact-electrique-comment-choisir/",
       "/comparatifs/nettoyant-contact-vs-degrippant/",
       "/guides/nettoyer-cosse-batterie-oxydee/"
