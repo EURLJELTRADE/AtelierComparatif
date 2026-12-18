@@ -63,6 +63,7 @@ export const topics = {
       "/guides/graisse-lithium-vs-silicone/",
       "/guides/lubrifiant-sec-ptfe-vs-silicone/",
       "/guides/graisse-nlgi-2-ep2-comment-choisir/",
+      "/guides/compatibilite-graisses-melange/",
       "/guides/produits-indispensables-atelier/"
     ]
   },
