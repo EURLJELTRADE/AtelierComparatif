@@ -242,3 +242,5 @@ Dans tous les cas, vérifiez les recommandations du fabricant avant d'appliquer 
 Pour approfondir les précautions liées aux matériaux, vous pouvez également consulter le guide technique consacré à la compatibilité du nettoyant frein publié par [JELSPRAY](https://jelspray.fr/blog/nettoyant-frein-plastique-caoutchouc-moteur/).
 
 AtelierComparatif complétera progressivement ce guide avec des tests et comparatifs de références disponibles sur le marché français.
+
+Pour distinguer le dégraissage des pièces de friction de l'entretien du circuit hydraulique, consultez aussi notre [guide des liquides de frein DOT 4, DOT 4 LV et DOT 5.1](/guides/liquide-frein-dot-4-lv-5-1/).

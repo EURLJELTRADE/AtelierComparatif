@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="titre desc">
+  <title id="titre">Liquides de frein : chaleur et fluidité à froid</title>
+  <desc id="desc">Deux graphiques comparent les exigences minimales d’ébullition humide et les maxima de viscosité à moins quarante degrés pour DOT 4, DOT 4 LV classe 6 et DOT 5.1.</desc>
+  <defs>
+    <linearGradient id="fond" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#172a38"/><stop offset="1" stop-color="#0d1924"/></linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#fond)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="54" y="52" font-size="21" font-weight="700" fill="#b9c9d2" letter-spacing="3">ATELIERCOMPARATIF · FREINAGE</text>
+    <text x="54" y="114" font-size="47" font-weight="700" fill="#ffffff">Deux critères, pas un seul DOT</text>
+    <rect x="54" y="154" width="532" height="424" rx="18" fill="#f3f5f6"/>
+    <rect x="614" y="154" width="532" height="424" rx="18" fill="#f3f5f6"/>
+    <g fill="#203545">
+      <text x="84" y="201" font-size="29" font-weight="bold">Ébullition humide</text>
+      <text x="84" y="235" font-size="20">Minimum de référence · °C</text>
+      <text x="644" y="201" font-size="29" font-weight="bold">Viscosité à −40 °C</text>
+      <text x="644" y="235" font-size="20">Maximum de référence · mm²/s</text>
+    </g>
+    <g font-size="21" fill="#203545" font-weight="bold">
+      <text x="84" y="282">DOT 4</text><text x="84" y="369">DOT 4 LV · classe 6</text><text x="84" y="456">DOT 5.1</text>
+      <text x="644" y="282">DOT 4</text><text x="644" y="369">DOT 4 LV · classe 6</text><text x="644" y="456">DOT 5.1</text>
+    </g>
+    <g fill="#dbe1e4">
+      <rect x="84" y="295" width="458" height="30" rx="4"/><rect x="84" y="382" width="458" height="30" rx="4"/><rect x="84" y="469" width="458" height="30" rx="4"/>
+      <rect x="644" y="295" width="458" height="30" rx="4"/><rect x="644" y="382" width="458" height="30" rx="4"/><rect x="644" y="469" width="458" height="30" rx="4"/>
+    </g>
+    <g fill="#a75219">
+      <rect x="84" y="295" width="355" height="30" rx="4"/><rect x="84" y="382" width="378" height="30" rx="4"/><rect x="84" y="469" width="412" height="30" rx="4"/>
+    </g>
+    <g fill="#176c80">
+      <rect x="644" y="295" width="412" height="30" rx="4"/><rect x="644" y="382" width="172" height="30" rx="4"/><rect x="644" y="469" width="206" height="30" rx="4"/>
+    </g>
+    <g fill="#ffffff" font-size="21" font-weight="bold" text-anchor="end">
+      <text x="430" y="317">155</text><text x="453" y="404">165</text><text x="487" y="491">180</text>
+      <text x="1047" y="317">1 800</text><text x="807" y="404">750</text><text x="841" y="491">900</text>
+    </g>
+    <g fill="#344b5a" font-size="19">
+      <text x="84" y="544">Plus élevé : exigence thermique supérieure.</text>
+      <text x="644" y="544">Plus bas : exigence de fluidité plus stricte.</text>
+    </g>
+    <text x="54" y="619" fill="#e1eaf0" font-size="22">Seuils FMVSS 116 et ISO 4925 classe 6 (synthèse HELLA).</text>
+    <text x="54" y="650" fill="#b9c9d2" font-size="19">Schéma éditorial – aucun résultat de test. Respecter la spécification du véhicule.</text>
+  </g>
+</svg>

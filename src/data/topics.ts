@@ -2,9 +2,10 @@ export const topics = {
   freinage: {
     name: "Freinage",
     seoTitle: "Produits de freinage : guides et comparatifs | AtelierComparatif",
-    description: "Nettoyants frein, formats aérosol ou bidon et comparatifs de références : tous nos contenus sur l’entretien du freinage.",
-    intro: "Le freinage est l’un des domaines où le choix du produit compte le plus. Cette rubrique regroupe nos guides sur les nettoyants frein, leur format, leur compatibilité et les principales références du marché.",
+    description: "Liquides de frein DOT 4, DOT 4 LV et DOT 5.1, nettoyants frein et comparatifs : nos guides pour l’entretien du freinage.",
+    intro: "Le freinage est l’un des domaines où le choix du produit compte le plus. Cette rubrique distingue les liquides hydrauliques de freinage des produits de nettoyage et regroupe nos guides sur les spécifications, les formats, la compatibilité et les références du marché.",
     links: [
+      "/guides/liquide-frein-dot-4-lv-5-1/",
       "/guides/nettoyant-frein-lequel-choisir/",
       "/comparatifs/nettoyants-frein-2026/",
       "/comparatifs/nettoyant-frein-aerosol-vs-bidon/",
