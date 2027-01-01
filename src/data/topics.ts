@@ -43,13 +43,14 @@ export const topics = {
   moteur: {
     name: "Moteur & admission",
     seoTitle: "Entretien moteur, injecteurs et EGR : guides pratiques",
-    description: "Guides sur le nettoyage moteur, les injecteurs, l’admission et les systèmes EGR.",
+    description: "Guides sur le nettoyage moteur, les injecteurs, le boîtier papillon, le débitmètre, l’admission et les systèmes EGR.",
     intro: "Le terme nettoyage moteur recouvre des opérations très différentes. Ce dossier distingue les nettoyants moteur, additifs injecteurs et produits pour admission ou EGR.",
     links: [
       "/guides/nettoyant-moteur-criteres-choix/",
       "/guides/nettoyant-injecteurs-utilite/",
       "/guides/nettoyant-egr-admission/",
-      "/guides/nettoyer-debitmetre-air/"
+      "/guides/nettoyer-debitmetre-air/",
+      "/guides/nettoyer-boitier-papillon/"
     ]
   },
   lubrification: {
@@ -71,10 +72,11 @@ export const topics = {
   assemblage: {
     name: "Assemblage & frein-filets",
     seoTitle: "Frein-filets et assemblage mécanique : guides et comparatifs",
-    description: "Guides sur les frein-filets, résistances faible, moyenne et forte, et choix selon l’assemblage.",
-    intro: "Sécuriser un assemblage fileté demande de choisir la bonne résistance et de comprendre la démontabilité attendue. Ce dossier regroupe nos contenus sur les frein-filets.",
+    description: "Guides sur les frein-filets, les résines d’étanchéité, le PTFE et les critères de choix selon l’assemblage.",
+    intro: "Sécuriser un assemblage fileté demande de choisir la bonne résistance et de comprendre la démontabilité attendue. Ce dossier distingue les produits de freinage des fixations et les solutions d’étanchéité des connexions filetées.",
     links: [
       "/guides/frein-filet-bleu-rouge-vert/",
+      "/guides/frein-filet-ou-etancheite-filetage/",
       "/comparatifs/frein-filet-faible-moyen-fort/",
       "/marques/loctite/"
     ]
