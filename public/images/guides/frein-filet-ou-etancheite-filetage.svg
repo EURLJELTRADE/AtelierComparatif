@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+<title id="t">Trois fonctions différentes du filetage</title><desc id="d">Une fixation mécanique, un raccord à étanchéité filetée et un raccord à joint indépendant, représentés en coupe schématique.</desc>
+<defs><pattern id="metal" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="9" height="9" fill="#b3c2ca"/><path d="M0 0V9" stroke="#82929d" stroke-width="2"/></pattern></defs>
+<rect width="1200" height="675" fill="#eef2f4"/>
+<g font-family="Arial, sans-serif" fill="#243949">
+<text x="54" y="58" font-size="21" font-weight="bold" letter-spacing="3">ATELIERCOMPARATIF · ASSEMBLAGE</text>
+<text x="54" y="119" font-size="45" font-weight="bold">Le filet ne fait pas toujours l’étanchéité</text>
+<g transform="translate(54 165)">
+<rect width="350" height="394" rx="15" fill="white"/><text x="175" y="45" text-anchor="middle" font-size="27" font-weight="bold">Fixation</text>
+<rect x="51" y="159" width="248" height="53" fill="url(#metal)" rx="4"/><rect x="127" y="80" width="96" height="54" fill="#728894" stroke="#243949" stroke-width="3"/><rect x="156" y="134" width="40" height="143" fill="#97aab5" stroke="#243949" stroke-width="3"/>
+<path d="M156 218l-12 8 12 8-12 8 12 8-12 8 12 8M196 218l12 8-12 8 12 8-12 8 12 8-12 8" stroke="#18799a" stroke-width="7" stroke-linejoin="round" fill="none"/>
+<path d="M112 216h40M198 216h40v59h-40M112 216v59h40" fill="url(#metal)" stroke="#243949" stroke-width="3"/>
+<path d="M145 245h-58v47" fill="none" stroke="#18799a" stroke-width="3"/><text x="175" y="326" text-anchor="middle" font-size="24" font-weight="bold" fill="#176c87">Frein-filet</text><text x="175" y="357" text-anchor="middle" font-size="19">Résistance au desserrage</text>
+</g>
+<g transform="translate(425 165)">
+<rect width="350" height="394" rx="15" fill="white"/><text x="175" y="45" text-anchor="middle" font-size="27" font-weight="bold">Raccord conique</text>
+<path d="M45 89H305V135H242L221 285H129L108 135H45Z" fill="url(#metal)" stroke="#243949" stroke-width="3"/>
+<path d="M131 89H219L198 287H152Z" fill="#91a5b0" stroke="#243949" stroke-width="3"/><path d="M163 89h24v198h-24z" fill="#d4e5e9"/>
+<path d="M110 139l19 11-17 10 16 11-13 12 13 10-10 12 10 10-6 13 6 10M240 139l-19 11 17 10-16 11 13 12-13 10 10 12-10 10 6 13-6 10" stroke="#b76a22" stroke-width="9" stroke-linejoin="round" fill="none"/>
+<text x="175" y="326" text-anchor="middle" font-size="24" font-weight="bold" fill="#a35317">Résine ou PTFE</text><text x="175" y="357" text-anchor="middle" font-size="19">Étanchéité dans le filet</text>
+</g>
+<g transform="translate(796 165)">
+<rect width="350" height="394" rx="15" fill="white"/><text x="175" y="45" text-anchor="middle" font-size="27" font-weight="bold">Raccord à portée</text>
+<rect x="45" y="170" width="260" height="108" rx="4" fill="url(#metal)" stroke="#243949" stroke-width="3"/>
+<path d="M112 92H238V148H209V270H141V148H112Z" fill="#94a8b3" stroke="#243949" stroke-width="3"/>
+<rect x="164" y="92" width="22" height="186" fill="#d4e5e9"/>
+<path d="M141 192l-12 8 12 8-12 8 12 8-12 8 12 8M209 192l12 8-12 8 12 8-12 8 12 8-12 8" stroke="#435864" stroke-width="5" fill="none"/>
+<ellipse cx="130" cy="158" rx="13" ry="9" fill="#27835e"/><ellipse cx="220" cy="158" rx="13" ry="9" fill="#27835e"/><path d="M233 159H280" stroke="#27835e" stroke-width="3"/>
+<text x="175" y="326" text-anchor="middle" font-size="24" font-weight="bold" fill="#21704e">Joint indépendant</text><text x="175" y="357" text-anchor="middle" font-size="19">Étanchéité sur la portée</text>
+</g>
+<text x="54" y="611" font-size="22">Coupes de principe · Identifier la connexion réelle et sa prescription avant toute intervention.</text>
+</g></svg>

@@ -160,3 +160,6 @@ La couleur est un raccourci pratique, mais la **référence technique** reste le
 Pour une maintenance courante, une résistance moyenne est souvent la solution la plus polyvalente.
 
 Pour aller plus loin, consultez notre [comparatif frein-filet faible, moyen et fort](/comparatifs/frein-filet-faible-moyen-fort/) et notre [histoire de Loctite](/marques/loctite/).
+
+
+Pour distinguer le freinage des fixations de l’étanchéité des raccords, consultez notre [guide frein-filet, résine d’étanchéité ou ruban PTFE](/guides/frein-filet-ou-etancheite-filetage/).

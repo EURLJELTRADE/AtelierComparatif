@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="t d">
+<title id="t">Anatomie simplifiée d’un boîtier papillon</title><desc id="d">Vue de face d’un conduit circulaire avec volet et dépôt périphérique, axe et boîtier d’actionnement électrique.</desc>
+<defs><linearGradient id="al" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f0f3f5"/><stop offset="1" stop-color="#9badb6"/></linearGradient><radialGradient id="bore"><stop stop-color="#61717e"/><stop offset="1" stop-color="#263844"/></radialGradient></defs>
+<rect width="1200" height="675" fill="#15242f"/>
+<g font-family="Arial, sans-serif" fill="#eef5f8">
+<text x="55" y="58" font-size="21" font-weight="bold" letter-spacing="3" fill="#b9c9d2">ATELIERCOMPARATIF · MOTEUR &amp; ADMISSION</text>
+<text x="55" y="121" font-size="46" font-weight="bold">Où s’accumulent les dépôts ?</text>
+<rect x="58" y="165" width="1084" height="438" rx="18" fill="#eaf0f3"/>
+<g transform="translate(448 380)">
+<rect x="-225" y="-188" width="450" height="376" rx="78" fill="url(#al)" stroke="#8296a3" stroke-width="4"/>
+<g fill="#4a606d"><circle cx="-173" cy="-136" r="13"/><circle cx="173" cy="-136" r="13"/><circle cx="-173" cy="136" r="13"/><circle cx="173" cy="136" r="13"/></g>
+<circle r="167" fill="#748894" stroke="#bcc9cf" stroke-width="5"/><circle r="149" fill="url(#bore)"/>
+<ellipse rx="139" ry="108" fill="#b6a36f" stroke="#4f5045" stroke-width="5"/>
+<path d="M-131 -35Q-76 -112 0 -107Q92 -105 132 -32M-131 38Q-91 98 -18 105Q78 116 132 35" fill="none" stroke="#734525" stroke-width="13" stroke-linecap="round" stroke-dasharray="27 9 10 7"/>
+<rect x="-161" y="-10" width="322" height="20" rx="8" fill="#738997" stroke="#455a68" stroke-width="3"/><circle cx="-65" cy="0" r="9" fill="#394b55"/><circle cx="65" cy="0" r="9" fill="#394b55"/>
+<rect x="225" y="-76" width="127" height="152" rx="14" fill="#384b58" stroke="#263844" stroke-width="4"/><path d="M352 -23h36v46h-36" fill="#596e7b"/><path d="M240 -43h96M240 -20h96M240 3h96M240 26h96M240 49h96" stroke="#526977" stroke-width="4"/>
+</g>
+<g stroke="#365262" stroke-width="3" fill="none">
+<path d="M343 273L231 208H104"/><path d="M438 380L158 390H104"/><path d="M535 439L782 501H1088"/><path d="M753 317L830 250H1088"/>
+</g>
+<g fill="#203545" font-size="23" font-weight="bold"><text x="104" y="198">Dépôts en bordure</text><text x="104" y="380">Axe du volet</text><text x="1088" y="238" text-anchor="end">Actionneur électrique</text><text x="1088" y="530" text-anchor="end">Volet du papillon</text></g>
+<text x="55" y="641" font-size="22" fill="#c4d2da">Schéma de principe · Le nettoyage ne doit pas endommager l’axe, le capteur ou l’actionneur.</text>
+</g></svg>

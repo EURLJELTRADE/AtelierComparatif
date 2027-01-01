@@ -227,3 +227,6 @@ Retrouvez les autres articles du [dossier moteur et admission](/dossiers/moteur/
 - [LIQUI MOLY — Notice du nettoyant papillon et exclusion du débitmètre](https://www.liqui-moly.com/fr/be/pro-line-nettoyeur-papillon-des-gaz-p000072.html)
 
 Sources consultées le 1er décembre 2026. Les notices du véhicule et les fiches de sécurité applicables restent prioritaires.
+
+
+Si le défaut concerne la commande de l’air admis plutôt que sa mesure, consultez notre [guide du boîtier papillon encrassé](/guides/nettoyer-boitier-papillon/).
